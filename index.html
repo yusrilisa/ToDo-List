@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="./src/output.css" rel="stylesheet" />
+    <title>ToDo List</title>
+</head>
+
+<body class="bg-gray-200 min-h-screen flex items-center justify-center">
+
+    <div class="bg-gray-500 shadow-xl rounded-xl p-6 w-full max-w-lg">
+        <h2 class="text-2xl font-bold mb-4 text-center text-white">TO DO LIST</h2>
+
+        <!-- Input -->
+        <div class="flex gap-2 mb-4">
+            <input id="taskInput" type="text" placeholder="Tambah Tugas"
+                class="w-full border border-gray-300 rounded-md px-3 py-2" />
+
+            <button onclick="addTask()" class="px-4 bg-blue-500 text-white font-semibold rounded-md hover:bg-blue-700">
+                Tambah
+            </button>
+        </div>
+
+        <!-- Filter -->
+        <div class="grid grid-cols-3 text-center border rounded-md overflow-hidden mb-4">
+            <button onclick="setFilter('all')" id="filter-all" class="py-2 bg-gray-600 text-white hover:bg-gray-700">
+                SEMUA
+            </button>
+            <button onclick="setFilter('done')" id="filter-done" class="py-2 bg-gray-600 text-white hover:bg-gray-700">
+                SELESAI
+            </button>
+            <button onclick="setFilter('not-done')" id="filter-not-done"
+                class="py-2 bg-gray-600 text-white hover:bg-gray-700">
+                BELUM
+            </button>
+        </div>
+
+        <!-- List -->
+        <ul id="taskList" class="space-y-3 bg-gray-300 p-3 rounded-md"></ul>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
